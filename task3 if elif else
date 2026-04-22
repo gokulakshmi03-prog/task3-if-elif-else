@@ -1,0 +1,152 @@
+#1)
+x=int(input("enter the number1: "))
+y=int(input("enter the number 2:"))
+z=int(input("enter the number3:"))
+if(x>y)and(x>z):
+      biggest=x
+elif(y>z):
+    biggest=y
+else:
+    biggest=z
+print("the biggest number is",biggest)
+
+
+#2)
+x=int(input("enter the first number"))
+y=int(input("enter the second number"))
+z=int(input("enter the third  number"))
+if(x<y)and(x<z):
+    smallest=x
+elif(y<z):
+    smallest=y
+else:
+    smallest=z
+print("the smallest number is",smallest)
+
+#3)
+x=int(input("enter the number"))
+if(x>0):
+    print("positive")
+elif(x<0):
+    print("negative")
+elif(x==0):
+    print("zero")
+else:
+    print("null")
+
+#4)
+x=int(input("enter the number"))
+if(x%5==0):  
+    print("multipleof 5")
+elif(x%3==0):
+    print("muliple of 3")
+elif(x%7==0):
+    print("muliple of 7")
+else:
+    print("none")
+
+x=int(input("enter the number" ))
+if(0<x<=5):
+    y=x*40
+    print("the fine to be payed in paisa",y)
+elif(6<=x<=10):
+    y=x*65
+    print("the fine to be payed in paisa ",y)
+elif(x>10):
+    y=x*80
+    print("the fine to be payed in paisa",y)
+
+#5)
+x=int(input("enter the number"))
+y=int(input("enter the number"))
+if(x+y):
+    print("the sum is:",x+y)
+elif(x-y)and(x*y):
+    print("the sub and mulpiple",x-y,x*y)
+elif(x/y):
+    print("the devide is",x/y)
+else:
+    print("none")                                
+
+price=int(input("enter the price"))
+price("price of the laptop",price)
+if(price>=50000):
+       price("no discount")
+       price("total price of laptop",price-d)
+elif(price>=5001)and(price<=10,000):
+    d=(price//100)*10
+    print("discount price ",d)
+    print("total price of laptop",price-d)
+elif(price>=100001)and(price<=50000):
+    d=(price//100)*15
+    print("discount price",d)
+    print("total price of laptop",price-d)
+elif(price<=150001):
+    d=(price//100)*20
+    print("discount price",d)
+    print("total price of laptop",price-d)
+else:
+    print("invalid input")
+
+
+#7)
+x=int(input("enter the weight of parcel"))
+booking=input("enter way of booking(o,e)")
+if(x<=100)and booking=='o':
+     print("ordinary booking price is $50")
+elif(x<=100)and booking=='e':
+    print("express booking price is $100")
+elif(x>=101)and(x<=500) and (booking=='o'):
+    print("ordinary booking price is 150")
+elif(x>=101)and(x<=500)and(booking=='e'):
+    print("express booking price is 200")
+elif(x>=501)and(x<=1000)and(booking=='o'):
+    print("ordinary booking price is 210")
+elif(x>=501)and(x<=1000)and(booking=='e'):
+    print("express booking price is 250")
+elif(x>=1000)and(booking=='o'):
+    print("ordinary booking price is 250")
+elif(x>=1000)and(booking=='e'):
+    print("express booking price is 300")
+else:
+    print("invalid")
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        
+      
